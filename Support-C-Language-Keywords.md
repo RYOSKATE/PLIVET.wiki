@@ -1,4 +1,4 @@
-| C Keywords           | support     |
+| C Keywords           | support (Y/N) |
 |----------------------|-------------|
 | auto                 | N           |
 | break                | Y           |
