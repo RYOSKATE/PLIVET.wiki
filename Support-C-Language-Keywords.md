@@ -30,10 +30,10 @@
 | union                | N           |
 | unsigned             | Y           |
 | void                 | Y           |
-| volatile             | Y (ignored) |
+| volatile             | ignored     |
 | while                | Y           |
-| _Bool (C99)          | Y (as bool  |
-| inline (C99)         | Y (ignored) |
+| _Bool (C99)          | Y (as bool) |
+| inline (C99)         | ignored     |
 | restrict (C99)       | N           |
 | _Complex (C99)       | N           |
 | _Imaginary (C99)     | N           |
